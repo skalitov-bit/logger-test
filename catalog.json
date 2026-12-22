@@ -5,7 +5,7 @@
       "id": "logger",
       "kind": "app",
       "title": "Logger",
-      "version": "0.23.3",
+      "version": "0.24.0",
       "description": "MHD test for a matching DME profile. Live gauges, CSV and local QR export.",
       "mguHmi": [
         "ID7"
@@ -13,17 +13,17 @@
       "uninstallable": true,
       "requires": {
         "logger-test-share": "0.7.2",
-        "idrive7-renderd": "2.1.20",
+        "logger-test-gpu": "0.24.0",
         "mgu-inputgate": "1.3.1"
       },
       "artifact": {
-        "name": "logger@0.23.3.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.23.3/logger%400.23.3.tgz",
-        "size": 621510,
-        "sha256": "8ef066dd7f3757c9decfaa95f768858e03413f7a2e95b024dd4aa87210075e9e"
+        "name": "logger@0.24.0.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.24.0/logger%400.24.0.tgz",
+        "size": 624619,
+        "sha256": "bc0f5ec0b1badff518ba65466eb01398481e7b5700b59aa6be5a8ad09a6b6149"
       },
       "author": "skalitov-bit",
-      "highest": "0.23.3",
+      "highest": "0.24.0",
       "icon": "logger.png",
       "iconSha256": "bafab2f18e69025773eb49aaa777e1c6972301ac7b0cf5e518fe794239e1b81d",
       "texts": {
@@ -48,12 +48,35 @@
       },
       "artifact": {
         "name": "logger-test-share@0.7.2.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.23.3/logger-test-share%400.7.2.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.24.0/logger-test-share%400.7.2.tgz",
         "size": 4341,
         "sha256": "53f3963c25e01fe4ae07af506e519feb332f8a5c73e35fd05baefe5c95a514c1"
       },
       "author": "skalitov-bit",
       "highest": "0.7.2"
+    },
+    {
+      "id": "logger-test-gpu",
+      "kind": "tool",
+      "title": "Logger Test GPU",
+      "description": "Private retained scene for Logger on ID7. Activates the graphics context on demand.",
+      "version": "0.24.0",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "mgu-deploy": "0.7.11",
+        "mgu-inputgate": "1.3.1"
+      },
+      "artifact": {
+        "name": "logger-test-gpu@0.24.0.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.24.0/logger-test-gpu%400.24.0.tgz",
+        "size": 92408,
+        "sha256": "f613a23953098c247b1db00d30f4234e13b882ab0e48d8056926da27eda191b1"
+      },
+      "author": "skalitov-bit",
+      "highest": "0.24.0"
     }
   ]
 }
