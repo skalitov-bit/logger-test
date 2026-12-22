@@ -1,4 +1,4 @@
-# Logger 0.23.2 · MGU Store
+# Logger 0.23.3 · MGU Store
 
 Тестовая версия для BMW iDrive 7 с экраном 1920 × 720 и совместимой прошивкой MHD. Запускается вручную. Плитки и Live chart используют одни и те же каналы. Логи можно скачать по локальной сети через QR.
 
@@ -6,11 +6,13 @@
 
 ## Установка
 
-1. Добавьте источник `skalitov-bit/logger-test` в MGU Store и обновите каталог. Для зависимостей нужен источник `cauliflowermossgrape/idrive7-apps` и основной источник Store.
-2. Выберите Logger 0.23.2. Требуются idrive7-renderd от 2.1.20, mgu-inputgate от 1.3.1, logger-share 0.7.1 и mgu-deploy от 0.7.11. При обновлении inputgate дождитесь следующего запуска MGU.
+1. Добавьте `skalitov-bit/logger-test` в MGU Store в режиме **Releases** и обновите каталог. Для зависимостей нужны основной источник Store и `cauliflowermossgrape/idrive7-apps` в режиме **Branch → main**.
+2. Выберите Logger 0.23.3. Требуются idrive7-renderd от 2.1.20, mgu-inputgate от 1.3.1, logger-test-share 0.7.2 и mgu-deploy от 0.7.11. При обновлении inputgate дождитесь следующего запуска MGU.
 3. Откройте Menu → Connection и проверьте статус MHD verified. Первую проверку проводите на стоящем автомобиле. Сборка прошла проверку на ПК. Стабильность на штатной системе пока не подтверждена.
 
-Идентификатор приложения `logger` сохранён. Установка обновляет существующий Logger. Для установки с USB распакуйте [Logger-0.23.2.zip](https://github.com/skalitov-bit/logger-test/releases/download/logger%400.23.2/Logger-0.23.2.zip) в корень накопителя. Должен появиться файл `mgu-repo/logger/catalog.json`.
+В 0.23.3 для QR используется **Logger Test Log Transfer 0.7.2** из этого же каталога. Утилита получила собственный идентификатор `logger-test-share`, службы, сокет, правило доступа и порт 8769. Предыдущая утилита остаётся на месте, если была установлена. Для обновления её удалять не требуется.
+
+Идентификатор приложения `logger` сохранён для обновления с 0.23.2 из этого источника. Если Store показывает привязку самого приложения к другому источнику, сохраните логи перед любым удалением. Для установки с USB распакуйте [Logger-0.23.3.zip](https://github.com/skalitov-bit/logger-test/releases/download/logger%400.23.3/Logger-0.23.3.zip) в корень накопителя. Должен появиться файл `mgu-repo/logger/catalog.json`.
 
 ## Первая страница
 
@@ -29,4 +31,4 @@
 
 Записываются 47 основных каналов и до 18 дополнительных по доступности. Недоступные каналы отображаются прочерком. Частота зависит от ответов автомобиля.
 
-[Релиз](https://github.com/skalitov-bit/logger-test/releases/tag/logger%400.23.2) · [Каталог MGU Store](https://github.com/skalitov-bit/logger-test/releases/download/catalog/catalog.json)
+[Релиз](https://github.com/skalitov-bit/logger-test/releases/tag/logger%400.23.3) · [Каталог MGU Store](https://github.com/skalitov-bit/logger-test/releases/download/catalog/catalog.json)
