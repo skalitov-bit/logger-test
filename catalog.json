@@ -1,0 +1,59 @@
+{
+  "schema": 2,
+  "components": [
+    {
+      "id": "logger",
+      "kind": "app",
+      "title": "Logger",
+      "version": "0.23.2",
+      "description": "MHD test for a matching DME profile. Live gauges, CSV and local QR export.",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "logger-share": "0.7.1",
+        "idrive7-renderd": "2.1.20",
+        "mgu-inputgate": "1.3.1"
+      },
+      "artifact": {
+        "name": "logger@0.23.2.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.23.2/logger%400.23.2.tgz",
+        "size": 621438,
+        "sha256": "5bce2a9dae076cfcac0184cf90b209f360e37569219af377a7c61f759919be2c"
+      },
+      "author": "skalitov-bit",
+      "highest": "0.23.2",
+      "icon": "logger.png",
+      "iconSha256": "bafab2f18e69025773eb49aaa777e1c6972301ac7b0cf5e518fe794239e1b81d",
+      "texts": {
+        "ru": {
+          "title": "Logger",
+          "description": "Тестовая версия для iDrive 7 с совместимым DME и MHD. Плитки, Live chart, AFR и локальный экспорт логов по QR."
+        }
+      }
+    },
+    {
+      "id": "logger-share",
+      "kind": "tool",
+      "title": "Logger Log Transfer",
+      "description": "Temporary local Wi-Fi access for downloading saved Logger files by QR code.",
+      "version": "0.7.1",
+      "mguHmi": [
+        "ID7"
+      ],
+      "uninstallable": true,
+      "requires": {
+        "mgu-deploy": "0.7.11"
+      },
+      "artifact": {
+        "name": "logger-share@0.7.1.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.23.2/logger-share%400.7.1.tgz",
+        "size": 4327,
+        "sha256": "606a3ed2c1a30852d72b9ab9728146da8615fdbc1d461c6d5314593f0e7b93d7"
+      },
+      "author": "skalitov-bit",
+      "highest": "0.7.1"
+    }
+  ]
+}
