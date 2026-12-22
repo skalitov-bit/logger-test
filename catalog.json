@@ -5,7 +5,7 @@
       "id": "logger",
       "kind": "app",
       "title": "Logger",
-      "version": "0.25.0",
+      "version": "0.25.1",
       "description": "MHD test for a matching DME profile. GPU dashboard up to 30 fps, diagnostics and local log downloads by QR.",
       "mguHmi": [
         "ID7"
@@ -18,13 +18,13 @@
         "mgu-inputgate": "1.3.1"
       },
       "artifact": {
-        "name": "logger@0.25.0.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.0/logger%400.25.0.tgz",
-        "size": 629532,
-        "sha256": "3a682abb5ecb19857df590f31d6395e0b20c26ef44d4c673d812ceabe9069f29"
+        "name": "logger@0.25.1.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.1/logger%400.25.1.tgz",
+        "size": 630909,
+        "sha256": "751c525d02c8302dc8d76a29f867a94295b8f1fe4df7f8aca5632d0e7139d2c8"
       },
       "author": "skalitov-bit",
-      "highest": "0.25.0",
+      "highest": "0.25.1",
       "icon": "logger.png",
       "iconSha256": "bafab2f18e69025773eb49aaa777e1c6972301ac7b0cf5e518fe794239e1b81d",
       "texts": {
@@ -49,7 +49,7 @@
       },
       "artifact": {
         "name": "logger-test-share@0.7.2.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.0/logger-test-share%400.7.2.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.1/logger-test-share%400.7.2.tgz",
         "size": 4341,
         "sha256": "53f3963c25e01fe4ae07af506e519feb332f8a5c73e35fd05baefe5c95a514c1"
       },
@@ -72,7 +72,7 @@
       },
       "artifact": {
         "name": "logger-test-gpu@0.24.0.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.0/logger-test-gpu%400.24.0.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.1/logger-test-gpu%400.24.0.tgz",
         "size": 92408,
         "sha256": "f613a23953098c247b1db00d30f4234e13b882ab0e48d8056926da27eda191b1"
       },

@@ -1,4 +1,4 @@
-# Logger 0.25.0 · MGU Store
+# Logger 0.25.1 · MGU Store
 
 Тестовая версия для BMW iDrive 7 с экраном 1920 × 720 и совместимой прошивкой MHD. Запускается вручную. Плитки и Live chart используют одни и те же каналы. Логи можно скачать по локальной сети через QR.
 
@@ -6,15 +6,21 @@
 
 ## Обновление через MGU Store
 
-Добавьте `skalitov-bit/logger-test` в режиме **Releases**, обновите каталог и выберите **Logger 0.25.0**. Для установки `idrive7-renderd` оставьте включённым источник `cauliflowermossgrape/idrive7-apps` в режиме **Branch → main**. Для остальных внешних зависимостей нужен основной источник Store.
+Добавьте `skalitov-bit/logger-test` в режиме **Releases**, обновите каталог и выберите **Logger 0.25.1**. Для установки `idrive7-renderd` оставьте включённым источник `cauliflowermossgrape/idrive7-apps` в режиме **Branch → main**. Для остальных внешних зависимостей нужен основной источник Store.
 
-[Релиз 0.25.0](https://github.com/skalitov-bit/logger-test/releases/tag/logger%400.25.0) · [Скачать архив для USB](https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.0/Logger-0.25.0.zip) · [Каталог MGU Store](https://github.com/skalitov-bit/logger-test/releases/download/catalog/catalog.json)
+[Релиз 0.25.1](https://github.com/skalitov-bit/logger-test/releases/tag/logger%400.25.1) · [Скачать архив для USB](https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.1/Logger-0.25.1.zip) · [Каталог MGU Store](https://github.com/skalitov-bit/logger-test/releases/download/catalog/catalog.json)
 
 ## Установка с USB
 
-Для теста используйте весь архив `Logger-0.25.0.zip`. Распакуйте его в корень накопителя. MGU Store должен увидеть `mgu-repo/logger/catalog.json`. Выберите Logger 0.25.0 и проверьте список зависимостей перед установкой. Сохраните нужные логи до смены версии.
+Для теста используйте весь архив `Logger-0.25.1.zip`. Распакуйте его в корень накопителя. MGU Store должен увидеть `mgu-repo/logger/catalog.json`. Выберите Logger 0.25.1 и проверьте список зависимостей перед установкой. Сохраните нужные логи до смены версии.
 
-В архиве находятся Logger 0.25.0, графический сервис `logger-test-gpu 0.24.0` и модуль QR `logger-test-share 0.7.2`. Внешние зависимости Store — `idrive7-renderd 2.1.20`, `mgu-deploy 0.7.11` и `mgu-inputgate 1.3.1` или совместимые более новые версии. Установка одного файла .mgu не устанавливает эти зависимости.
+В архиве находятся Logger 0.25.1, графический сервис `logger-test-gpu 0.24.0` и модуль QR `logger-test-share 0.7.2`. Внешние зависимости Store — `idrive7-renderd 2.1.20`, `mgu-deploy 0.7.11` и `mgu-inputgate 1.3.1` или совместимые более новые версии. Установка одного файла .mgu не устанавливает эти зависимости.
+
+## Восстановление связи с DME
+
+Если на плитках отображается Connection lost, откройте Menu → Connection. В строке под статусом указан этап последнего сбоя. Сохраните Diagnostics / QR и нажмите Reconnect. Приложение завершает старый сеанс, создаёт новое подключение и повторяет проверку совместимости. Если последняя ошибка возникла при запросе расширенного пакета или дополнительного идентификатора, на следующем подключении для опроса DME используются 47 основных каналов. До нового полного подключения пять дополнительных диагностических каналов останутся пустыми. Подписки на штатные сигналы MGU работают отдельно.
+
+После восстановления убедитесь, что статус сменился на Live и показания меняются. Запись после обрыва нужно начать заново. При повторном сбое сохраните новый отчёт. В краткой сводке поле Attempt показывает номер попытки подключения, last fault содержит этап последнего сбоя. В JSON доступны dme.lastLoss, dme.lastCleanupError и dme.coreNext.
 
 ## Как получить диагностику
 
@@ -59,4 +65,4 @@
 
 Записываются 47 основных каналов и до 18 дополнительных по доступности. Недоступные каналы отображаются прочерком. Частота зависит от ответов автомобиля.
 
-Графический сервис распространяется по GPL-3.0. [Исходники сервиса и лицензии](https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.0/Logger-GPU-source-0.24.0.zip).
+Графический сервис распространяется по GPL-3.0. [Исходники сервиса и лицензии](https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.1/Logger-GPU-source-0.24.0.zip).
