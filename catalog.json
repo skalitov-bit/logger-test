@@ -5,8 +5,8 @@
       "id": "logger",
       "kind": "app",
       "title": "Logger",
-      "version": "0.25.19",
-      "description": "Classic gauges with smooth Live needles and PEAK, tiles and Live chart. MHD 468205 and read-only 506406. Local QR export.",
+      "version": "0.25.21",
+      "description": "Classic gauges with a white startup sweep, LCD dot matrix and PEAK. MHD 468205 and read-only 506406. Local QR export.",
       "mguHmi": [
         "ID7"
       ],
@@ -18,19 +18,19 @@
         "mgu-inputgate": "1.3.1"
       },
       "artifact": {
-        "name": "logger@0.25.19.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.19/logger%400.25.19.tgz",
-        "size": 1582898,
-        "sha256": "b653c5c053a914a48aa50dae736452e46f34d2f09000e2faa6dfcd18e3a28bb8"
+        "name": "logger@0.25.21.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.21/logger%400.25.21.tgz",
+        "size": 1586307,
+        "sha256": "730ea5606c9ffba7b7dfedffbdf72155580cbe0964150bf16c9f9e4045ca78e2"
       },
       "author": "skalitov-bit",
-      "highest": "0.25.19",
+      "highest": "0.25.21",
       "icon": "logger.png",
       "iconSha256": "bafab2f18e69025773eb49aaa777e1c6972301ac7b0cf5e518fe794239e1b81d",
       "texts": {
         "ru": {
           "title": "Logger",
-          "description": "Приборы Classic с плавными стрелками и PEAK, плитки и Live chart. MHD 468205 и чтение данных 506406. Логи и диагностика по QR."
+          "description": "Приборы Classic с белой подсветкой, тестом стрелок, матричными дисплеями и PEAK. MHD 468205 и чтение данных 506406. Экспорт по QR."
         }
       }
     },
@@ -49,7 +49,7 @@
       },
       "artifact": {
         "name": "logger-test-share@0.7.2.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.19/logger-test-share%400.7.2.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.21/logger-test-share%400.7.2.tgz",
         "size": 4341,
         "sha256": "53f3963c25e01fe4ae07af506e519feb332f8a5c73e35fd05baefe5c95a514c1"
       },
@@ -72,7 +72,7 @@
       },
       "artifact": {
         "name": "logger-test-gpu@0.24.0.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.19/logger-test-gpu%400.24.0.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.21/logger-test-gpu%400.24.0.tgz",
         "size": 92408,
         "sha256": "f613a23953098c247b1db00d30f4234e13b882ab0e48d8056926da27eda191b1"
       },
