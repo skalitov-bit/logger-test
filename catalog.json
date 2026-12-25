@@ -5,8 +5,8 @@
       "id": "logger",
       "kind": "app",
       "title": "Logger",
-      "version": "0.25.32",
-      "description": "Classic gauges with analog Defi dials, AEM displays and manifold boost. MHD 468205 and read-only 506406. Local QR export.",
+      "version": "0.25.38",
+      "description": "Ramp FD HUD, Classic gauges, tiles and Live chart. MHD 468205 and read-only 506406. Local QR export.",
       "mguHmi": [
         "ID7"
       ],
@@ -15,22 +15,23 @@
         "logger-test-share": "0.7.2",
         "logger-test-gpu": "0.24.0",
         "idrive7-renderd": "2.1.20",
-        "mgu-inputgate": "1.3.1"
+        "mgu-inputgate": "1.3.1",
+        "cluster-render": "0.11.0"
       },
       "artifact": {
-        "name": "logger@0.25.32.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.32/logger%400.25.32.tgz",
-        "size": 1464569,
-        "sha256": "b0c32ac0735089a422318f8f8234300f2083545f835baedf8b76eb5dc8e6555c"
+        "name": "logger@0.25.38.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.38/logger%400.25.38.tgz",
+        "size": 2140184,
+        "sha256": "e2e08892eaedac2da6856265059c643a38d329c7e9285efea7dcf6ae9b4a3a9d"
       },
       "author": "skalitov-bit",
-      "highest": "0.25.32",
+      "highest": "0.25.38",
       "icon": "logger.png",
       "iconSha256": "bafab2f18e69025773eb49aaa777e1c6972301ac7b0cf5e518fe794239e1b81d",
       "texts": {
         "ru": {
           "title": "Logger",
-          "description": "Стрелочные приборы Défi, дисплеи AEM и давление в коллекторе. MHD 468205 и чтение данных 506406. Экспорт по QR."
+          "description": "Проекция Ramp FD с приоритетом SpeedCAM, приборы Défi и AEM, плитки и графики. MHD 468205 и чтение 506406. Экспорт по QR."
         }
       }
     },
@@ -49,7 +50,7 @@
       },
       "artifact": {
         "name": "logger-test-share@0.7.2.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.32/logger-test-share%400.7.2.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.38/logger-test-share%400.7.2.tgz",
         "size": 4341,
         "sha256": "53f3963c25e01fe4ae07af506e519feb332f8a5c73e35fd05baefe5c95a514c1"
       },
@@ -72,7 +73,7 @@
       },
       "artifact": {
         "name": "logger-test-gpu@0.24.0.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.32/logger-test-gpu%400.24.0.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.38/logger-test-gpu%400.24.0.tgz",
         "size": 92408,
         "sha256": "f613a23953098c247b1db00d30f4234e13b882ab0e48d8056926da27eda191b1"
       },
