@@ -5,7 +5,7 @@
       "id": "logger",
       "kind": "app",
       "title": "Logger",
-      "version": "0.25.38",
+      "version": "0.25.53",
       "description": "Ramp FD HUD, Classic gauges, tiles and Live chart. MHD 468205 and read-only 506406. Local QR export.",
       "mguHmi": [
         "ID7"
@@ -19,13 +19,13 @@
         "cluster-render": "0.11.0"
       },
       "artifact": {
-        "name": "logger@0.25.38.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.38/logger%400.25.38.tgz",
-        "size": 2140184,
-        "sha256": "e2e08892eaedac2da6856265059c643a38d329c7e9285efea7dcf6ae9b4a3a9d"
+        "name": "logger@0.25.53.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.53/logger%400.25.53.tgz",
+        "size": 2157391,
+        "sha256": "2061d83692cb2d3316cb33a6e3dce8bd5cb405a7520d1c558dfb870352766caa"
       },
       "author": "skalitov-bit",
-      "highest": "0.25.38",
+      "highest": "0.25.53",
       "icon": "logger.png",
       "iconSha256": "bafab2f18e69025773eb49aaa777e1c6972301ac7b0cf5e518fe794239e1b81d",
       "texts": {
@@ -50,7 +50,7 @@
       },
       "artifact": {
         "name": "logger-test-share@0.7.2.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.38/logger-test-share%400.7.2.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.53/logger-test-share%400.7.2.tgz",
         "size": 4341,
         "sha256": "53f3963c25e01fe4ae07af506e519feb332f8a5c73e35fd05baefe5c95a514c1"
       },
@@ -73,7 +73,7 @@
       },
       "artifact": {
         "name": "logger-test-gpu@0.24.0.tgz",
-        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.38/logger-test-gpu%400.24.0.tgz",
+        "url": "https://github.com/skalitov-bit/logger-test/releases/download/logger%400.25.53/logger-test-gpu%400.24.0.tgz",
         "size": 92408,
         "sha256": "f613a23953098c247b1db00d30f4234e13b882ab0e48d8056926da27eda191b1"
       },
